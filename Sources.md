@@ -32,3 +32,6 @@ This list includes potential information sources and references. Please add rele
 ## Channels
 
 - [peaksurvival](http://www.youtube.com/peaksurvival)
+
+## Gear 
+- [REI: The Ten Essentials](http://www.rei.com/learn/expert-advice/ten-essentials.html)
