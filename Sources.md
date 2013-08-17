@@ -17,6 +17,14 @@ This list includes potential information sources and references. Please add rele
 
 ## Plastics
 
+- [Resin_identification_code](http://en.wikipedia.org/wiki/Resin_identification_code)
+- [Solar_water_disinfection](http://en.wikipedia.org/wiki/Solar_water_disinfection)
+- [Plastic-Resin-Codes-PDF](http://plastics.americanchemistry.com/Plastic-Resin-Codes-PDF)
+- [different-types-of-plastic.htm](http://www.qualitylogoproducts.com/lib/different-types-of-plastic.htm)
+- [colorado-recycles.org: newresincodes.pdf](http://www.colorado-recycles.org/pdf/recyclingtips/newresincodes.pdf)
+- [cawrecycles.org: resin_code](http://www.cawrecycles.org/issues/plastic_campaign/resin_code)
+- [tupperware.com: safety assurance](http://www.tupperware.com.sg/safety_assurance_decoding.php)
+- [PlasticResinCodes.jpg](http://www.garrison.hawaii.army.mil/sustainability/Documents/Recycling/PlasticResinCodes.jpg)
 - [hhs.gov/safety/bpa/](http://hhs.gov/safety/bpa/)
 - [which-plastics-are-safe](http://www.care2.com/greenliving/which-plastics-are-safe.html)
 - [26petplastic.htm](http://health.usnews.com/usnews/health/articles/070726/26petplastic.htm)
