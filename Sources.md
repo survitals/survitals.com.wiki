@@ -18,6 +18,7 @@ This list includes potential information sources and references. Please add rele
 ## Plastics
 
 - [Resin_identification_code](http://en.wikipedia.org/wiki/Resin_identification_code)
+- [plastics.americanchemistry.com/Life-Cycle](http://plastics.americanchemistry.com/Life-Cycle)
 - [Solar_water_disinfection](http://en.wikipedia.org/wiki/Solar_water_disinfection)
 - [Plastic-Resin-Codes-PDF](http://plastics.americanchemistry.com/Plastic-Resin-Codes-PDF)
 - [different-types-of-plastic.htm](http://www.qualitylogoproducts.com/lib/different-types-of-plastic.htm)
