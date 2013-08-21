@@ -6,6 +6,7 @@ This list includes potential information sources and references. Please add rele
 - [emergency disinfection](http://water.epa.gov/drink/emerprep/emergencydisinfection.cfm)
 - [water-pathogens](http://hsc.sca.nsw.gov.au/biology/water-pathogens)
 - [sodis.ch](http://www.sodis.ch)
+- [cdc.gov/safewater/storage.html](http://www.cdc.gov/safewater/storage.html)
 - [how-to-purify-water-with-sunlight](http://modernsurvivalblog.com/health/how-to-purify-water-with-sunlight/)
 - [dehydration-adults](http://www.webmd.com/a-to-z-guides/dehydration-adults)
 - [dehydration-influences-mood-cognition](http://psychcentral.com/news/2012/02/20/dehydration-influences-mood-cognition/35037.html)
