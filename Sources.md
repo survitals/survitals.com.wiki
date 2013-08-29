@@ -45,3 +45,7 @@ This list includes potential information sources and references. Please add rele
 
 ## Gear 
 - [REI: The Ten Essentials](http://www.rei.com/learn/expert-advice/ten-essentials.html)
+
+## Travel 
+
+[TSA: Prohibited Items](http://www.tsa.gov/traveler-information/prohibited-items)
