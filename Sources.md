@@ -2,9 +2,11 @@ This list includes potential information sources and references. Please add rele
 
 ## Kit/Gear 
 - [Red Cross UK: Emergency-kit](http://www.redcross.org.uk/What-we-do/Preparing-for-disasters/How-to-prepare-for-emergencies/Ready-for-winter/Prepare-your-emergency-kit)
-- [emergency.cdc.gov/preparedness/kit/disasters/](http://emergency.cdc.gov/preparedness/kit/disasters/)
+- [CDC emergency.cdc.gov/preparedness/kit/disasters/](http://emergency.cdc.gov/preparedness/kit/disasters/)
 - [ready.gov/basic-disaster-supplies-kit](http://www.ready.gov/basic-disaster-supplies-kit)
 - [stockpilingchecklist.pdf](http://www.getreadyforflu.org/clocksstocks/PDF/stockpilingchecklist.pdf)
+- [LA Times: Earthquake Survival Kit](http://www.latimes.com/la-me-disaster17sep17-side,0,5062287.htmlstory)
+- [72hours.org](http://72hours.org/build_kit.html)
 - [REI: The Ten Essentials](http://www.rei.com/learn/expert-advice/ten-essentials.html)
 
 ## Water
