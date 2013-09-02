@@ -1,5 +1,12 @@
 This list includes potential information sources and references. Please add relevant useful links for us to refer too.
 
+## Kit/Gear 
+- [Red Cross UK: Emergency-kit](http://www.redcross.org.uk/What-we-do/Preparing-for-disasters/How-to-prepare-for-emergencies/Ready-for-winter/Prepare-your-emergency-kit)
+- [emergency.cdc.gov/preparedness/kit/disasters/](http://emergency.cdc.gov/preparedness/kit/disasters/)
+- [ready.gov/basic-disaster-supplies-kit](http://www.ready.gov/basic-disaster-supplies-kit)
+- [stockpilingchecklist.pdf](http://www.getreadyforflu.org/clocksstocks/PDF/stockpilingchecklist.pdf)
+- [REI: The Ten Essentials](http://www.rei.com/learn/expert-advice/ten-essentials.html)
+
 ## Water
 
 - [availability](http://water.epa.gov/infrastructure/sustain/availability_wp.cfm)
@@ -15,6 +22,7 @@ This list includes potential information sources and references. Please add rele
 - [tropical water procurement](http://www.survivaliq.com/survival/tropical-survival_s5.htm)
 - [water health importance](http://www.freedrinkingwater.com/water-education/water-health.htm)
 - [cruise_chem/water/watdiet](http://www.chem.duke.edu/~jds/cruise_chem/water/watdiet.html)
+- [ready.gov/managing-water](http://www.ready.gov/managing-water)
 
 ## Plastics
 
@@ -39,13 +47,10 @@ This list includes potential information sources and references. Please add rele
 - [firstaid.webmd.com](http://firstaid.webmd.com/)
 - [hesperian.org/books-and-resources/](http://hesperian.org/books-and-resources/)
 
-## Channels
-
-- [peaksurvival](http://www.youtube.com/peaksurvival)
-
-## Gear 
-- [REI: The Ten Essentials](http://www.rei.com/learn/expert-advice/ten-essentials.html)
-
 ## Travel 
 
 [TSA: Prohibited Items](http://www.tsa.gov/traveler-information/prohibited-items)
+
+## Channels
+
+- [peaksurvival](http://www.youtube.com/peaksurvival)
