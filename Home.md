@@ -1,1 +1,1 @@
-- [Sources](./wiki/Sources)
+- [Sources](Sources)
