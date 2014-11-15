@@ -25,6 +25,7 @@ This list includes potential information sources and references. Please add rele
 - [water health importance](http://www.freedrinkingwater.com/water-education/water-health.htm)
 - [cruise_chem/water/watdiet](http://www.chem.duke.edu/~jds/cruise_chem/water/watdiet.html)
 - [ready.gov/managing-water](http://www.ready.gov/managing-water)
+- [Drowning Risks](http://www.cdc.gov/features/dsdrowningrisks/)
 
 ## Plastics
 
