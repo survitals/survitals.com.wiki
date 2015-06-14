@@ -54,6 +54,9 @@ This list includes potential information sources and references. Please add rele
 
 [TSA: Prohibited Items](http://www.tsa.gov/traveler-information/prohibited-items)
 
+## Survival
+
+[40 below](http://www.nald.ca/library/learning/yukon/40below/40below.pdf)
 ## Channels
 
 - [peaksurvival](http://www.youtube.com/peaksurvival)
